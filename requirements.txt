@@ -1,4 +1,4 @@
-requests>=2.32.3,<3
+requests>=2.34.2,<3
 pyspark==4.0.1
 delta-spark==4.0.0
 fastapi==0.168.4
