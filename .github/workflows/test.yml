@@ -1,0 +1,41 @@
+name: Validate synthetic claims
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      RUN_SPARK_TESTS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      SPARK_LOCAL_IP: 127.0.0.1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Validate source tree and dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+          python validate.py
+          python design/contract.py
+          python -m unittest discover -s design/tests
+          python -m unittest discover -s tests
+      - name: Run synthetic path end to end
+        run: |
+          python setup_delta.py
+          python run.py --source demo --data "$RUNNER_TEMP/claims"
+          python -m unittest tests.pipeline_output
+        env:
+          CLAIMS_TEST_LAKE: ${{ runner.temp }}/claims

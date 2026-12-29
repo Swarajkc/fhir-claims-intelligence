@@ -1,0 +1,1541 @@
+{
+  "version": "2.0-review",
+  "description": "Proposed logical Delta tables for the synthetic HAPI R4 demo. Key constraints are asserted by checks.",
+  "tables": {
+    "bronze_patient": {
+      "grain": "One distinct raw Patient payload for a source identity and version.",
+      "key": [
+        "bronze_key"
+      ],
+      "columns": {
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "source_version": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "source_updated_at": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "raw_json": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "raw_sha256": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "extraction_timestamp": {
+          "type": "TIMESTAMP",
+          "nullable": false
+        },
+        "ingestion_date": {
+          "type": "DATE",
+          "nullable": false
+        },
+        "batch_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "page_number": {
+          "type": "INT",
+          "nullable": false
+        },
+        "entry_position": {
+          "type": "INT",
+          "nullable": false
+        },
+        "search_mode": {
+          "type": "STRING",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "bronze_eob": {
+      "grain": "One distinct raw ExplanationOfBenefit payload for a source identity and version.",
+      "key": [
+        "bronze_key"
+      ],
+      "columns": {
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "source_version": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "source_updated_at": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "raw_json": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "raw_sha256": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "extraction_timestamp": {
+          "type": "TIMESTAMP",
+          "nullable": false
+        },
+        "ingestion_date": {
+          "type": "DATE",
+          "nullable": false
+        },
+        "batch_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "page_number": {
+          "type": "INT",
+          "nullable": false
+        },
+        "entry_position": {
+          "type": "INT",
+          "nullable": false
+        },
+        "search_mode": {
+          "type": "STRING",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "bronze_claim": {
+      "grain": "One distinct raw Claim payload for a source identity and version.",
+      "key": [
+        "bronze_key"
+      ],
+      "columns": {
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "source_version": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "source_updated_at": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "raw_json": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "raw_sha256": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "extraction_timestamp": {
+          "type": "TIMESTAMP",
+          "nullable": false
+        },
+        "ingestion_date": {
+          "type": "DATE",
+          "nullable": false
+        },
+        "batch_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "page_number": {
+          "type": "INT",
+          "nullable": false
+        },
+        "entry_position": {
+          "type": "INT",
+          "nullable": false
+        },
+        "search_mode": {
+          "type": "STRING",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "bronze_coverage": {
+      "grain": "One distinct raw Coverage payload for a source identity and version.",
+      "key": [
+        "bronze_key"
+      ],
+      "columns": {
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "source_version": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "source_updated_at": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "raw_json": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "raw_sha256": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "extraction_timestamp": {
+          "type": "TIMESTAMP",
+          "nullable": false
+        },
+        "ingestion_date": {
+          "type": "DATE",
+          "nullable": false
+        },
+        "batch_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "page_number": {
+          "type": "INT",
+          "nullable": false
+        },
+        "entry_position": {
+          "type": "INT",
+          "nullable": false
+        },
+        "search_mode": {
+          "type": "STRING",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "bronze_encounter": {
+      "grain": "One distinct raw Encounter payload for a source identity and version.",
+      "key": [
+        "bronze_key"
+      ],
+      "columns": {
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "source_version": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "source_updated_at": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "raw_json": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "raw_sha256": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "extraction_timestamp": {
+          "type": "TIMESTAMP",
+          "nullable": false
+        },
+        "ingestion_date": {
+          "type": "DATE",
+          "nullable": false
+        },
+        "batch_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "page_number": {
+          "type": "INT",
+          "nullable": false
+        },
+        "entry_position": {
+          "type": "INT",
+          "nullable": false
+        },
+        "search_mode": {
+          "type": "STRING",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "silver_patient": {
+      "grain": "One current Patient in the release.",
+      "key": [
+        "snapshot_id",
+        "patient_key"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "patient_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "active": {
+          "type": "BOOLEAN",
+          "nullable": true
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "silver_claim_request": {
+      "grain": "One current Claim submission. Only used for reconciliation.",
+      "key": [
+        "snapshot_id",
+        "request_key"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "request_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "patient_key": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "patient_link": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "provider_ref": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "status": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "use_code": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "created_at": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "submitted_value": {
+          "type": "DECIMAL(34,16)",
+          "nullable": true
+        },
+        "currency": {
+          "type": "STRING",
+          "nullable": true
+        }
+      },
+      "links": [
+        {
+          "local": [
+            "snapshot_id",
+            "patient_key"
+          ],
+          "parent": "silver_patient",
+          "columns": [
+            "snapshot_id",
+            "patient_key"
+          ],
+          "rule": "when_resolved"
+        }
+      ],
+      "serve": "restricted"
+    },
+    "silver_claim": {
+      "grain": "One accepted, current claim-use EOB, including headers without items.",
+      "key": [
+        "snapshot_id",
+        "eob_key"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "eob_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "request_key": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "request_link": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "patient_key": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "patient_link": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "provider_type": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "provider_ref": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "provider_link": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "insurer_ref": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "insurer_link": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "status": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "outcome": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "use_code": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "claim_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "type_codings": {
+          "type": "ARRAY<STRUCT<system:STRING,code:STRING,version:STRING>>",
+          "nullable": false
+        },
+        "created_text": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "created_at": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "billable_start": {
+          "type": "DATE",
+          "nullable": true
+        },
+        "billable_end": {
+          "type": "DATE",
+          "nullable": true
+        },
+        "billing_month": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "payment_date": {
+          "type": "DATE",
+          "nullable": true
+        },
+        "identifier_group": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "item_count": {
+          "type": "INT",
+          "nullable": false
+        },
+        "financial_scope": {
+          "type": "BOOLEAN",
+          "nullable": false
+        }
+      },
+      "links": [
+        {
+          "local": [
+            "snapshot_id",
+            "patient_key"
+          ],
+          "parent": "silver_patient",
+          "columns": [
+            "snapshot_id",
+            "patient_key"
+          ],
+          "rule": "when_resolved"
+        },
+        {
+          "local": [
+            "snapshot_id",
+            "request_key"
+          ],
+          "parent": "silver_claim_request",
+          "columns": [
+            "snapshot_id",
+            "request_key"
+          ],
+          "rule": "when_resolved"
+        }
+      ],
+      "serve": "restricted"
+    },
+    "silver_claim_line": {
+      "grain": "One accepted top-level EOB item, independent of its number of codings or amounts.",
+      "key": [
+        "snapshot_id",
+        "eob_key",
+        "line_sequence"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "eob_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "line_sequence": {
+          "type": "INT",
+          "nullable": false
+        },
+        "product_codings": {
+          "type": "ARRAY<STRUCT<system:STRING,code:STRING,version:STRING>>",
+          "nullable": true
+        },
+        "category_codings": {
+          "type": "ARRAY<STRUCT<system:STRING,code:STRING,version:STRING>>",
+          "nullable": true
+        },
+        "service_group": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "mapping_state": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "service_start": {
+          "type": "DATE",
+          "nullable": true
+        },
+        "service_end": {
+          "type": "DATE",
+          "nullable": true
+        },
+        "service_month": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "quantity": {
+          "type": "DECIMAL(34,16)",
+          "nullable": true
+        },
+        "net_value": {
+          "type": "DECIMAL(34,16)",
+          "nullable": true
+        },
+        "net_currency": {
+          "type": "STRING",
+          "nullable": true
+        }
+      },
+      "links": [
+        {
+          "local": [
+            "snapshot_id",
+            "eob_key"
+          ],
+          "parent": "silver_claim",
+          "columns": [
+            "snapshot_id",
+            "eob_key"
+          ],
+          "rule": "required"
+        }
+      ],
+      "serve": "restricted"
+    },
+    "silver_coverage": {
+      "grain": "One current standalone Coverage or one fragment in its owning EOB.",
+      "key": [
+        "snapshot_id",
+        "coverage_key"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "coverage_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "owner_eob_key": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "origin": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "patient_key": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "beneficiary_link": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "status": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "coverage_type": {
+          "type": "ARRAY<STRUCT<system:STRING,code:STRING,version:STRING>>",
+          "nullable": true
+        },
+        "payor_refs": {
+          "type": "ARRAY<STRING>",
+          "nullable": true
+        },
+        "period_start": {
+          "type": "DATE",
+          "nullable": true
+        },
+        "period_end": {
+          "type": "DATE",
+          "nullable": true
+        }
+      },
+      "links": [
+        {
+          "local": [
+            "snapshot_id",
+            "patient_key"
+          ],
+          "parent": "silver_patient",
+          "columns": [
+            "snapshot_id",
+            "patient_key"
+          ],
+          "rule": "when_resolved"
+        },
+        {
+          "local": [
+            "snapshot_id",
+            "owner_eob_key"
+          ],
+          "parent": "silver_claim",
+          "columns": [
+            "snapshot_id",
+            "eob_key"
+          ],
+          "rule": "when_contained"
+        }
+      ],
+      "serve": "restricted"
+    },
+    "silver_claim_coverage": {
+      "grain": "One EOB insurance entry, even with no resolved target.",
+      "key": [
+        "snapshot_id",
+        "eob_key",
+        "insurance_pos"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "eob_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "insurance_pos": {
+          "type": "INT",
+          "nullable": false
+        },
+        "focal": {
+          "type": "BOOLEAN",
+          "nullable": true
+        },
+        "coverage_key": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "link_state": {
+          "type": "STRING",
+          "nullable": false
+        }
+      },
+      "links": [
+        {
+          "local": [
+            "snapshot_id",
+            "eob_key"
+          ],
+          "parent": "silver_claim",
+          "columns": [
+            "snapshot_id",
+            "eob_key"
+          ],
+          "rule": "required"
+        },
+        {
+          "local": [
+            "snapshot_id",
+            "coverage_key"
+          ],
+          "parent": "silver_coverage",
+          "columns": [
+            "snapshot_id",
+            "coverage_key"
+          ],
+          "rule": "when_resolved"
+        }
+      ],
+      "serve": "restricted"
+    },
+    "silver_encounter": {
+      "grain": "One current Encounter. Patient linkage uses subject.",
+      "key": [
+        "snapshot_id",
+        "encounter_key"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "encounter_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "patient_key": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "subject_link": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "status": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "class_system": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "class_code": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "start_ts": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "end_ts": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "service_provider_ref": {
+          "type": "STRING",
+          "nullable": true
+        }
+      },
+      "links": [
+        {
+          "local": [
+            "snapshot_id",
+            "patient_key"
+          ],
+          "parent": "silver_patient",
+          "columns": [
+            "snapshot_id",
+            "patient_key"
+          ],
+          "rule": "when_resolved"
+        }
+      ],
+      "serve": "restricted"
+    },
+    "silver_line_encounter": {
+      "grain": "One encounter reference occurrence on an accepted EOB item.",
+      "key": [
+        "snapshot_id",
+        "eob_key",
+        "line_sequence",
+        "ref_pos"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "eob_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "line_sequence": {
+          "type": "INT",
+          "nullable": false
+        },
+        "ref_pos": {
+          "type": "INT",
+          "nullable": false
+        },
+        "encounter_key": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "link_state": {
+          "type": "STRING",
+          "nullable": false
+        }
+      },
+      "links": [
+        {
+          "local": [
+            "snapshot_id",
+            "eob_key",
+            "line_sequence"
+          ],
+          "parent": "silver_claim_line",
+          "columns": [
+            "snapshot_id",
+            "eob_key",
+            "line_sequence"
+          ],
+          "rule": "required"
+        },
+        {
+          "local": [
+            "snapshot_id",
+            "encounter_key"
+          ],
+          "parent": "silver_encounter",
+          "columns": [
+            "snapshot_id",
+            "encounter_key"
+          ],
+          "rule": "when_resolved"
+        }
+      ],
+      "serve": "restricted"
+    },
+    "silver_amount": {
+      "grain": "One EOB monetary or adjudication element, even if it has several codings or no value.",
+      "key": [
+        "snapshot_id",
+        "eob_key",
+        "source_path"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "eob_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_path": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "amount_scope": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "line_sequence": {
+          "type": "INT",
+          "nullable": true
+        },
+        "category_codings": {
+          "type": "ARRAY<STRUCT<system:STRING,code:STRING,version:STRING>>",
+          "nullable": true
+        },
+        "metric_code": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "raw_value": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "amount_value": {
+          "type": "DECIMAL(34,16)",
+          "nullable": true
+        },
+        "currency": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "eligibility": {
+          "type": "STRING",
+          "nullable": false
+        }
+      },
+      "links": [
+        {
+          "local": [
+            "snapshot_id",
+            "eob_key"
+          ],
+          "parent": "silver_claim",
+          "columns": [
+            "snapshot_id",
+            "eob_key"
+          ],
+          "rule": "required"
+        },
+        {
+          "local": [
+            "snapshot_id",
+            "eob_key",
+            "line_sequence"
+          ],
+          "parent": "silver_claim_line",
+          "columns": [
+            "snapshot_id",
+            "eob_key",
+            "line_sequence"
+          ],
+          "rule": "when_line"
+        }
+      ],
+      "serve": "restricted"
+    },
+    "ref_service_category": {
+      "grain": "One reviewed mapping by release, field role, coding system and code.",
+      "key": [
+        "map_version",
+        "field_role",
+        "code_system",
+        "code"
+      ],
+      "columns": {
+        "map_version": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "field_role": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "code_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "code": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "service_group": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_url": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "reviewed_on": {
+          "type": "DATE",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "ops_batch": {
+      "grain": "One source resource extraction window per attempted run.",
+      "key": [
+        "batch_id",
+        "source_system",
+        "resource_type"
+      ],
+      "columns": {
+        "batch_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "window_start": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "window_end": {
+          "type": "TIMESTAMP",
+          "nullable": false
+        },
+        "run_kind": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "state": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "started_at": {
+          "type": "TIMESTAMP",
+          "nullable": false
+        },
+        "completed_at": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "page_count": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "entries_seen": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "inserted_rows": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "replay_rows": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "rejected_entries": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "error_code": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "distinct_identified_versions": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "missing_id_entries": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "repeated_version_entries": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "reported_total": {
+          "type": "BIGINT",
+          "nullable": true
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "ops_release": {
+      "grain": "One candidate or published cross-table snapshot.",
+      "key": [
+        "snapshot_id"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "batch_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "as_of_utc": {
+          "type": "TIMESTAMP",
+          "nullable": false
+        },
+        "map_version": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "rules_version": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "manifest_json": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "state": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "published_at": {
+          "type": "TIMESTAMP",
+          "nullable": true
+        },
+        "check_failures": {
+          "type": "INT",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "dq_quarantine": {
+      "grain": "One rejected entity or entry at its original locator. Reasons are stored together.",
+      "key": [
+        "snapshot_id",
+        "rejection_key"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "rejection_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "batch_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "source_system": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "entity_path": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "reason_codes": {
+          "type": "ARRAY<STRING>",
+          "nullable": false
+        },
+        "raw_entry_json": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "rejected_at": {
+          "type": "TIMESTAMP",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "dq_issue": {
+      "grain": "One rule hit for one source entity or child.",
+      "key": [
+        "snapshot_id",
+        "entity_key",
+        "rule_code"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "entity_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "resource_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "entity_path": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "rule_code": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "severity": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "bronze_key": {
+          "type": "STRING",
+          "nullable": true
+        },
+        "disposition": {
+          "type": "STRING",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "restricted"
+    },
+    "gold_claims_summary": {
+      "grain": "One billing month, EOB status, outcome and claim type.",
+      "key": [
+        "snapshot_id",
+        "billing_month",
+        "status",
+        "outcome",
+        "claim_type"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "billing_month": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "status": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "outcome": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "claim_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "eob_count": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "finance_scope_count": {
+          "type": "BIGINT",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "aggregate"
+    },
+    "gold_monthly_expenditure": {
+      "grain": "One billing month, financial metric and currency. Only observed valid amounts.",
+      "key": [
+        "snapshot_id",
+        "billing_month",
+        "metric_code",
+        "currency"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "billing_month": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "metric_code": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "currency": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "total_value": {
+          "type": "DECIMAL(38,16)",
+          "nullable": false
+        },
+        "observed_eobs": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "zero_eobs": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "dated_payments": {
+          "type": "BIGINT",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "aggregate"
+    },
+    "gold_patient_utilization": {
+      "grain": "One resolved patient in the full snapshot with an active EOB or qualifying Encounter.",
+      "key": [
+        "snapshot_id",
+        "patient_key"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "patient_key": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "active_eobs": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "encounter_count": {
+          "type": "BIGINT",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "distribution_only"
+    },
+    "gold_provider_analytics": {
+      "grain": "One billing month and typed provider alias. Unlinked records have explicit buckets.",
+      "key": [
+        "snapshot_id",
+        "billing_month",
+        "provider_type",
+        "provider_alias"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "billing_month": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "provider_type": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "provider_alias": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "active_eobs": {
+          "type": "BIGINT",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "aggregate"
+    },
+    "gold_service_category": {
+      "grain": "One service month and category, including unmapped. Counts use accepted active lines.",
+      "key": [
+        "snapshot_id",
+        "service_month",
+        "service_group"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "service_month": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "service_group": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "line_count": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "distinct_eobs": {
+          "type": "BIGINT",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "aggregate"
+    },
+    "gold_claims_data_quality": {
+      "grain": "One rule and population per snapshot. Populations can have different units.",
+      "key": [
+        "snapshot_id",
+        "rule_code",
+        "population"
+      ],
+      "columns": {
+        "snapshot_id": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "rule_code": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "population": {
+          "type": "STRING",
+          "nullable": false
+        },
+        "affected": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "denominator": {
+          "type": "BIGINT",
+          "nullable": false
+        },
+        "rate": {
+          "type": "DECIMAL(20,10)",
+          "nullable": true
+        },
+        "severity": {
+          "type": "STRING",
+          "nullable": false
+        }
+      },
+      "links": [],
+      "serve": "aggregate"
+    }
+  }
+}

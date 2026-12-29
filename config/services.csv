@@ -1,0 +1,8 @@
+field_role,code_system,code,service_group
+category,https://bluebutton.cms.gov/resources/variables/line_cms_type_srvc_cd,1,Medical care
+category,https://bluebutton.cms.gov/resources/variables/line_cms_type_srvc_cd,2,Surgery
+category,https://bluebutton.cms.gov/resources/variables/line_cms_type_srvc_cd,3,Consultation
+category,https://bluebutton.cms.gov/resources/variables/line_cms_type_srvc_cd,4,Diagnostic radiology
+category,https://bluebutton.cms.gov/resources/variables/line_cms_type_srvc_cd,5,Diagnostic laboratory
+category,https://bluebutton.cms.gov/resources/variables/line_cms_type_srvc_cd,6,Therapeutic radiology
+category,https://bluebutton.cms.gov/resources/variables/line_cms_type_srvc_cd,7,Anesthesia

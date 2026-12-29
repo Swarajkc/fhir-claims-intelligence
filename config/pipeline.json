@@ -1,0 +1,14 @@
+{
+  "base": "https://hapi.fhir.org/baseR4",
+  "resources": {
+    "ExplanationOfBenefit": "bronze_eob",
+    "Claim": "bronze_claim",
+    "Coverage": "bronze_coverage",
+    "Encounter": "bronze_encounter",
+    "Patient": "bronze_patient"
+  },
+  "page_size": 500, "maximum_pages": 1000, "pause_seconds": 0.4,
+  "attempts": 4, "timeout_seconds": 60, "overlap_seconds": 300,
+  "rules_version": "r4-1.0", "map_version": "cms-tos-1",
+  "currencies": ["USD","INR","SAR","KES","EUR","CAD","GBP","AUD","NZD","CHF","JPY","CNY","NPR","ZAR","AED"]
+}

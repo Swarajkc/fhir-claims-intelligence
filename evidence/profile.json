@@ -1,0 +1,573 @@
+{
+  "business_identifiers": {
+    "distinct_sets": 990,
+    "rows_in_repeated_sets": 1214,
+    "sets_repeated": 308,
+    "with_usable_set": 1896
+  },
+  "details": {
+    "Claim": {
+      "line_count": 5002,
+      "lines_with_net_value": 2833,
+      "with_lastUpdated": 2139,
+      "with_versionId": 2139
+    },
+    "Claim_patient_link": {
+      "Patient": 2131,
+      "contained": 1,
+      "display_only": 1,
+      "missing": 6
+    },
+    "Coverage": {
+      "with_lastUpdated": 1355,
+      "with_versionId": 1355
+    },
+    "Coverage_patient_link": {
+      "Patient": 944,
+      "contained": 1,
+      "identifier": 410
+    },
+    "Encounter": {
+      "with_lastUpdated": 100,
+      "with_versionId": 100
+    },
+    "Encounter_patient_link": {
+      "Patient": 97,
+      "identifier": 1,
+      "missing": 2
+    },
+    "ExplanationOfBenefit": {
+      "missing_required_header": 215,
+      "missing_total_category": 1,
+      "with_carin_profile": 53,
+      "with_insurance_array": 1923,
+      "with_lastUpdated": 2133,
+      "with_patient_liability_code": 0,
+      "with_versionId": 2133
+    },
+    "Patient": {
+      "with_lastUpdated": 100,
+      "with_versionId": 100
+    },
+    "claim_total_currency": {
+      "KES": 2,
+      "SAR": 2,
+      "USD": 1954,
+      "other": 4
+    },
+    "dates": {
+      "billable_start": 1796,
+      "created": 1924,
+      "payment_date": 60
+    },
+    "eob_outcome": {
+      "complete": 1921,
+      "missing": 212
+    },
+    "eob_status": {
+      "active": 2117,
+      "draft": 16
+    },
+    "eob_type_codings": {
+      "institutional": 1426,
+      "oral": 4,
+      "pharmacy": 351,
+      "professional": 352
+    },
+    "eob_use": {
+      "claim": 2133
+    },
+    "lines": {
+      "bad_sequence": 0,
+      "coded_service": 4821,
+      "count": 4822,
+      "dated": 4654,
+      "headers_any_adjudication": 1610,
+      "headers_duplicate_sequence": 0,
+      "headers_every_line_has_adjudication": 450,
+      "headers_with_encounter": 1614,
+      "headers_with_items": 2077,
+      "known_service_system": 4818,
+      "multiple_codings": 1,
+      "net_value": 2698
+    },
+    "service_codings": {
+      "CDT": 9,
+      "CPT": 267,
+      "CVX": 728,
+      "HCPCS": 9,
+      "LOINC": 78,
+      "NDC": 274,
+      "RxNorm": 78,
+      "SNOMED_CT": 3376,
+      "absent_reason": 3
+    }
+  },
+  "distinct_months": {
+    "billable_start": 237,
+    "created": 238,
+    "payment_date": 24
+  },
+  "financial": {
+    "header_adjudication_entries": {
+      "discriminator.benefitpaymentstatus.no_amount": 1
+    },
+    "line_adjudication_entries": {
+      "carin.paidbypatient.USD": 110,
+      "carin.paidtoprovider.USD": 110,
+      "cms.line_alowd_chrg_amt.USD": 2531,
+      "cms.line_bene_ptb_ddctbl_amt.USD": 2531,
+      "cms.line_coinsrnc_amt.USD": 2531,
+      "cms.line_prcsg_ind_cd.no_amount": 2531,
+      "cms.line_prvdr_pmt_amt.USD": 2531,
+      "cms.line_sbmtd_chrg_amt.USD": 2531,
+      "discriminator.inoutnetwork.no_amount": 109,
+      "hl7.benefit.USD": 2,
+      "hl7.eligible.USD": 109,
+      "hl7.submitted.USD": 110,
+      "no_system.benefit.USD": 21,
+      "no_system.discount.USD": 1,
+      "no_system.dispensingfee.USD": 263,
+      "no_system.paidtoprovider.USD": 263,
+      "no_system.submitted.USD": 284
+    },
+    "payment": {
+      "USD": 1693,
+      "fraction_of_cent": 1124,
+      "negative": 0,
+      "numeric": 1693,
+      "with_billable_start": 1627,
+      "with_date": 60,
+      "zero": 305
+    },
+    "total_entries": {
+      "carin.paidbypatient.USD": 53,
+      "carin.paidtoprovider.USD": 53,
+      "hl7.benefit.USD": 2,
+      "hl7.eligible.USD": 52,
+      "hl7.submitted.INR": 1,
+      "hl7.submitted.USD": 1631,
+      "no_system.benefit.USD": 21,
+      "no_system.submitted.USD": 230,
+      "uncoded.USD": 1
+    },
+    "usd_comparisons": {
+      "payment_vs_provider_comparable": 52,
+      "payment_vs_provider_equal": 52,
+      "submitted_vs_claim_comparable": 1578,
+      "submitted_vs_claim_equal": 1553,
+      "submitted_vs_claim_over_cent": 25,
+      "submitted_vs_lines_comparable": 165,
+      "submitted_vs_lines_equal": 162,
+      "submitted_vs_lines_over_cent": 3
+    }
+  },
+  "finished_utc": "2026-12-23T04:17:21+00:00",
+  "inventory": {
+    "Claim": {
+      "count_http": 200,
+      "count_utc": "2026-12-23T04:17:02+00:00",
+      "distinct_ids": 2139,
+      "included_entries": 0,
+      "last_page_utc": "2026-12-23T04:17:13+00:00",
+      "matched": 2139,
+      "missing_ids": 0,
+      "more_pages": false,
+      "page_rows": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        139
+      ],
+      "page_size": 200,
+      "repeated_ids": 0,
+      "reported": 2139,
+      "search_http": 200
+    },
+    "Coverage": {
+      "count_http": 200,
+      "count_utc": "2026-12-23T04:17:14+00:00",
+      "distinct_ids": 1355,
+      "included_entries": 0,
+      "last_page_utc": "2026-12-23T04:17:20+00:00",
+      "matched": 1355,
+      "missing_ids": 0,
+      "more_pages": false,
+      "page_rows": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        155
+      ],
+      "page_size": 200,
+      "repeated_ids": 0,
+      "reported": 1355,
+      "search_http": 200
+    },
+    "Encounter": {
+      "count_http": 200,
+      "count_utc": "2026-12-23T04:17:20+00:00",
+      "distinct_ids": 100,
+      "included_entries": 0,
+      "last_page_utc": "2026-12-23T04:17:21+00:00",
+      "matched": 100,
+      "missing_ids": 0,
+      "more_pages": true,
+      "page_rows": [
+        100
+      ],
+      "page_size": 100,
+      "repeated_ids": 0,
+      "reported": 22619,
+      "search_http": 200
+    },
+    "ExplanationOfBenefit": {
+      "count_http": 200,
+      "count_utc": "2026-12-23T04:16:36+00:00",
+      "distinct_ids": 2133,
+      "included_entries": 3726,
+      "last_page_utc": "2026-12-23T04:17:02+00:00",
+      "matched": 2133,
+      "missing_ids": 0,
+      "more_pages": false,
+      "page_rows": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        33
+      ],
+      "page_size": 100,
+      "repeated_ids": 0,
+      "reported": 2133,
+      "search_http": 200
+    },
+    "Patient": {
+      "count_http": 200,
+      "count_utc": "2026-12-23T04:16:35+00:00",
+      "distinct_ids": 100,
+      "included_entries": 0,
+      "last_page_utc": "2026-12-23T04:16:36+00:00",
+      "matched": 100,
+      "missing_ids": 0,
+      "more_pages": true,
+      "page_rows": [
+        100
+      ],
+      "page_size": 100,
+      "repeated_ids": 0,
+      "reported": 45359,
+      "search_http": 200
+    }
+  },
+  "overlap": {
+    "contained_coverage": 1568,
+    "linked": 1568,
+    "standalone_coverage": 0,
+    "usd_claims": 1568,
+    "usd_patients": 54,
+    "usd_providers": 142,
+    "with_payment_date": 0,
+    "with_usd_amounts": 1568,
+    "zero_payment": 296
+  },
+  "references": {
+    "careTeam": {
+      "Organization": 1,
+      "Practitioner": 1637,
+      "display_only": 4,
+      "distinct_literal": 170,
+      "literal": 1638,
+      "nodes": 1642,
+      "targets_seen_more_than_once": 132
+    },
+    "claim": {
+      "Claim": 1639,
+      "distinct_included": 1638,
+      "distinct_literal": 1638,
+      "included": 1639,
+      "literal": 1639,
+      "missing": 494,
+      "nodes": 2133,
+      "same_patient": 1639,
+      "targets_seen_more_than_once": 1,
+      "unresolved_literal": 0
+    },
+    "coverage": {
+      "Coverage": 86,
+      "contained": 1572,
+      "contained_resolved": 1572,
+      "contained_same_patient": 1572,
+      "display_only": 2,
+      "distinct_included": 27,
+      "distinct_literal": 27,
+      "identifier": 263,
+      "included": 86,
+      "literal": 86,
+      "nodes": 1923,
+      "same_patient": 86,
+      "targets_seen_more_than_once": 14,
+      "unresolved_literal": 0
+    },
+    "encounter": {
+      "Encounter": 1671,
+      "distinct_included": 1532,
+      "distinct_literal": 1532,
+      "included": 1671,
+      "literal": 1671,
+      "nodes": 1671,
+      "same_patient": 1671,
+      "targets_seen_more_than_once": 69,
+      "unresolved_literal": 0
+    },
+    "insurer": {
+      "Organization": 83,
+      "display_only": 1876,
+      "distinct_literal": 24,
+      "literal": 83,
+      "missing": 174,
+      "nodes": 2133,
+      "targets_seen_more_than_once": 14
+    },
+    "patient": {
+      "Patient": 1870,
+      "distinct_included": 290,
+      "distinct_literal": 290,
+      "identifier": 263,
+      "included": 1870,
+      "literal": 1870,
+      "nodes": 2133,
+      "targets_seen_more_than_once": 68,
+      "unresolved_literal": 0
+    },
+    "provider": {
+      "Organization": 272,
+      "Practitioner": 1568,
+      "display_only": 27,
+      "distinct_included": 181,
+      "distinct_literal": 181,
+      "identifier": 263,
+      "included": 1840,
+      "literal": 1840,
+      "missing": 3,
+      "nodes": 2133,
+      "targets_seen_more_than_once": 135,
+      "unresolved_literal": 0
+    }
+  },
+  "server": {
+    "base": "https://hapi.fhir.org/baseR4",
+    "fhir_version": "4.0.1",
+    "resources": {
+      "Claim": {
+        "last_updated_search": true,
+        "read": true,
+        "search": true
+      },
+      "Coverage": {
+        "last_updated_search": true,
+        "read": true,
+        "search": true
+      },
+      "Encounter": {
+        "last_updated_search": true,
+        "read": true,
+        "search": true
+      },
+      "ExplanationOfBenefit": {
+        "last_updated_search": true,
+        "read": true,
+        "search": true
+      },
+      "Patient": {
+        "last_updated_search": true,
+        "read": true,
+        "search": true
+      }
+    }
+  },
+  "started_utc": "2026-12-23T04:16:30+00:00",
+  "top_level_fields": {
+    "Claim": {
+      "_other": 76,
+      "billablePeriod": 1787,
+      "careTeam": 61,
+      "contained": 1,
+      "created": 2127,
+      "diagnosis": 612,
+      "extension": 45,
+      "facility": 286,
+      "id": 2139,
+      "identifier": 128,
+      "insurance": 2113,
+      "insurer": 201,
+      "item": 2122,
+      "meta": 2139,
+      "patient": 2133,
+      "payee": 2,
+      "prescription": 236,
+      "priority": 2071,
+      "procedure": 971,
+      "provider": 2125,
+      "referral": 11,
+      "resourceType": 2139,
+      "status": 2133,
+      "subType": 9,
+      "supportingInfo": 596,
+      "text": 1,
+      "total": 1962,
+      "type": 2130,
+      "use": 2133
+    },
+    "Claim.item": {
+      "_other": 5,
+      "bodySite": 15,
+      "careTeamSequence": 4,
+      "category": 3,
+      "diagnosisSequence": 828,
+      "encounter": 1928,
+      "extension": 47,
+      "informationSequence": 879,
+      "locationCodeableConcept": 154,
+      "locationReference": 1,
+      "modifier": 133,
+      "net": 2833,
+      "procedureSequence": 1406,
+      "productOrService": 5002,
+      "quantity": 398,
+      "sequence": 4998,
+      "servicedDate": 408,
+      "servicedPeriod": 3,
+      "unitPrice": 306
+    },
+    "Coverage": {
+      "_other": 152,
+      "beneficiary": 1355,
+      "class": 1017,
+      "costToBeneficiary": 172,
+      "extension": 213,
+      "id": 1355,
+      "identifier": 1010,
+      "language": 150,
+      "meta": 1355,
+      "order": 296,
+      "payor": 1355,
+      "period": 900,
+      "policyHolder": 576,
+      "relationship": 475,
+      "resourceType": 1355,
+      "status": 1355,
+      "subscriber": 363,
+      "subscriberId": 1067,
+      "text": 153,
+      "type": 1012
+    },
+    "EOB.item": {
+      "adjudication": 2927,
+      "bodySite": 5,
+      "careTeamSequence": 109,
+      "category": 4259,
+      "diagnosisSequence": 509,
+      "encounter": 1671,
+      "informationSequence": 871,
+      "locationCodeableConcept": 4362,
+      "modifier": 10,
+      "net": 2698,
+      "productOrService": 4821,
+      "quantity": 375,
+      "revenue": 173,
+      "sequence": 4822,
+      "servicedDate": 395,
+      "servicedPeriod": 4259,
+      "subSite": 1
+    },
+    "Encounter": {
+      "_other": 5,
+      "class": 100,
+      "extension": 1,
+      "id": 100,
+      "identifier": 86,
+      "location": 2,
+      "meta": 100,
+      "participant": 41,
+      "period": 92,
+      "reasonCode": 4,
+      "resourceType": 100,
+      "serviceProvider": 7,
+      "status": 100,
+      "subject": 98,
+      "type": 6
+    },
+    "ExplanationOfBenefit": {
+      "adjudication": 1,
+      "billablePeriod": 1796,
+      "careTeam": 1624,
+      "claim": 1639,
+      "contained": 1572,
+      "created": 1924,
+      "diagnosis": 577,
+      "disposition": 5,
+      "extension": 1,
+      "facility": 360,
+      "id": 2133,
+      "identifier": 1896,
+      "insurance": 1923,
+      "insurer": 1959,
+      "item": 2077,
+      "meta": 2133,
+      "outcome": 1921,
+      "patient": 2133,
+      "payment": 1693,
+      "procedure": 1,
+      "processNote": 1,
+      "provider": 2130,
+      "referral": 1572,
+      "resourceType": 2133,
+      "status": 2133,
+      "subType": 43,
+      "supportingInfo": 316,
+      "total": 1864,
+      "type": 2133,
+      "use": 2133
+    },
+    "Patient": {
+      "active": 100,
+      "birthDate": 98,
+      "gender": 98,
+      "id": 100,
+      "identifier": 100,
+      "meta": 100,
+      "name": 100,
+      "resourceType": 100,
+      "telecom": 2,
+      "text": 2
+    }
+  }
+}

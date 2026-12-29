@@ -1,0 +1,10 @@
+{
+  "resources": {
+    "Patient":              {"page_size": 100, "pages": 1},
+    "ExplanationOfBenefit": {"page_size": 100, "pages": 30},
+    "Claim":                {"page_size": 200, "pages": 15},
+    "Coverage":             {"page_size": 200, "pages": 15},
+    "Encounter":            {"page_size": 100, "pages": 1}
+  },
+  "pause_seconds": 0.35
+}

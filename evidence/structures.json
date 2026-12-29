@@ -1,0 +1,743 @@
+{
+  "Claim": {
+    "created": "<string>",
+    "id": "<string>",
+    "insurance": [
+      {
+        "coverage": {
+          "reference": "<string>"
+        },
+        "focal": "<boolean>",
+        "sequence": "<number>"
+      }
+    ],
+    "item": [
+      {
+        "net": {
+          "value": "<number>"
+        },
+        "productOrService": {
+          "coding": [
+            {
+              "code": "<string>",
+              "system": "<string>"
+            }
+          ]
+        },
+        "sequence": "<number>",
+        "unitPrice": {
+          "value": "<number>"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "<string>",
+      "profile": [
+        "<string>"
+      ],
+      "source": "<string>",
+      "versionId": "<string>"
+    },
+    "patient": {
+      "reference": "<string>"
+    },
+    "priority": {
+      "coding": [
+        {
+          "code": "<string>",
+          "system": "<string>"
+        }
+      ]
+    },
+    "provider": {
+      "reference": "<string>"
+    },
+    "resourceType": "<string>",
+    "status": "<string>",
+    "type": {
+      "coding": [
+        {
+          "code": "<string>",
+          "system": "<string>"
+        }
+      ]
+    },
+    "use": "<string>"
+  },
+  "Coverage": {
+    "beneficiary": {
+      "display": "<string>",
+      "reference": "<string>"
+    },
+    "class": [
+      {
+        "name": "<string>",
+        "type": {
+          "coding": [
+            {
+              "code": "<string>",
+              "system": "<string>"
+            }
+          ]
+        },
+        "value": "<string>"
+      }
+    ],
+    "id": "<string>",
+    "identifier": [
+      {
+        "system": "<string>",
+        "value": "<string>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "<string>",
+      "source": "<string>",
+      "versionId": "<string>"
+    },
+    "payor": [
+      {
+        "display": "<string>",
+        "reference": "<string>"
+      }
+    ],
+    "period": {
+      "end": "<string>",
+      "start": "<string>"
+    },
+    "relationship": {
+      "coding": [
+        {
+          "code": "<string>",
+          "display": "<string>",
+          "system": "<string>"
+        }
+      ]
+    },
+    "resourceType": "<string>",
+    "status": "<string>",
+    "subscriber": {
+      "display": "<string>",
+      "reference": "<string>"
+    },
+    "subscriberId": "<string>",
+    "type": {
+      "coding": [
+        {
+          "code": "<string>",
+          "display": "<string>",
+          "system": "<string>"
+        }
+      ]
+    }
+  },
+  "Encounter": {
+    "class": {
+      "code": "<string>",
+      "system": "<string>"
+    },
+    "id": "<string>",
+    "meta": {
+      "lastUpdated": "<string>",
+      "source": "<string>",
+      "versionId": "<string>"
+    },
+    "participant": [
+      {
+        "individual": {
+          "reference": "<string>"
+        }
+      }
+    ],
+    "resourceType": "<string>",
+    "status": "<string>",
+    "subject": {
+      "reference": "<string>"
+    }
+  },
+  "ExplanationOfBenefit": {
+    "billablePeriod": {
+      "end": "<string>",
+      "start": "<string>"
+    },
+    "careTeam": [
+      {
+        "provider": {
+          "reference": "<string>"
+        },
+        "role": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ],
+          "text": "<string>"
+        },
+        "sequence": "<number>"
+      }
+    ],
+    "created": "<string>",
+    "diagnosis": [
+      {
+        "diagnosisCodeableConcept": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ],
+          "text": "<string>"
+        },
+        "sequence": "<number>",
+        "type": [
+          {
+            "coding": [
+              {
+                "code": "<string>",
+                "display": "<string>",
+                "system": "<string>"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "<string>",
+    "identifier": [
+      {
+        "system": "<string>",
+        "type": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ],
+          "text": "<string>"
+        },
+        "value": "<string>"
+      }
+    ],
+    "insurance": [
+      {
+        "coverage": {
+          "reference": "<string>"
+        },
+        "focal": "<boolean>"
+      }
+    ],
+    "insurer": {
+      "display": "<string>",
+      "reference": "<string>"
+    },
+    "item": [
+      {
+        "adjudication": [
+          {
+            "amount": {
+              "currency": "<string>",
+              "value": "<number>"
+            },
+            "category": {
+              "coding": [
+                {
+                  "code": "<string>",
+                  "display": "<string>",
+                  "system": "<string>"
+                }
+              ]
+            }
+          }
+        ],
+        "careTeamSequence": [
+          "<number>"
+        ],
+        "diagnosisSequence": [
+          "<number>"
+        ],
+        "encounter": [
+          {
+            "reference": "<string>"
+          }
+        ],
+        "locationCodeableConcept": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ],
+          "text": "<string>"
+        },
+        "productOrService": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ],
+          "text": "<string>"
+        },
+        "quantity": {
+          "value": "<number>"
+        },
+        "sequence": "<number>",
+        "servicedDate": "<string>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "<string>",
+      "profile": [
+        "<string>"
+      ],
+      "source": "<string>",
+      "tag": [
+        {
+          "code": "<string>",
+          "display": "<string>",
+          "system": "<string>"
+        }
+      ],
+      "versionId": "<string>"
+    },
+    "outcome": "<string>",
+    "patient": {
+      "reference": "<string>"
+    },
+    "payment": {
+      "amount": {
+        "currency": "<string>",
+        "value": "<number>"
+      },
+      "date": "<string>",
+      "type": {
+        "coding": [
+          {
+            "code": "<string>",
+            "display": "<string>",
+            "system": "<string>"
+          }
+        ],
+        "text": "<string>"
+      }
+    },
+    "provider": {
+      "reference": "<string>"
+    },
+    "resourceType": "<string>",
+    "status": "<string>",
+    "supportingInfo": [
+      {
+        "category": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ],
+          "text": "<string>"
+        },
+        "code": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ],
+          "text": "<string>"
+        },
+        "sequence": "<number>"
+      }
+    ],
+    "total": [
+      {
+        "amount": {
+          "currency": "<string>",
+          "value": "<number>"
+        },
+        "category": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ]
+        }
+      }
+    ],
+    "type": {
+      "coding": [
+        {
+          "code": "<string>",
+          "display": "<string>",
+          "system": "<string>"
+        }
+      ],
+      "text": "<string>"
+    },
+    "use": "<string>"
+  },
+  "Patient": {
+    "active": "<boolean>",
+    "birthDate": "<string>",
+    "gender": "<string>",
+    "id": "<string>",
+    "identifier": [
+      {
+        "system": "<string>",
+        "value": "<string>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "<string>",
+      "source": "<string>",
+      "tag": [
+        {
+          "code": "<string>",
+          "display": "<string>",
+          "system": "<string>"
+        }
+      ],
+      "versionId": "<string>"
+    },
+    "name": [
+      {
+        "family": "<string>",
+        "given": [
+          "<string>"
+        ],
+        "use": "<string>"
+      }
+    ],
+    "resourceType": "<string>"
+  },
+  "contained_coverage": {
+    "billablePeriod": {
+      "end": "<string>",
+      "start": "<string>"
+    },
+    "careTeam": [
+      {
+        "provider": {
+          "reference": "<string>"
+        },
+        "role": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ]
+        },
+        "sequence": "<number>"
+      }
+    ],
+    "claim": {
+      "reference": "<string>"
+    },
+    "contained": [
+      {
+        "id": "<string>",
+        "resourceType": "<string>",
+        "status": "<string>",
+        "subject": {
+          "reference": "<string>"
+        }
+      }
+    ],
+    "created": "<string>",
+    "facility": {
+      "display": "<string>",
+      "reference": "<string>"
+    },
+    "id": "<string>",
+    "identifier": [
+      {
+        "system": "<string>",
+        "value": "<string>"
+      }
+    ],
+    "insurance": [
+      {
+        "coverage": {
+          "display": "<string>",
+          "reference": "<string>"
+        },
+        "focal": "<boolean>"
+      }
+    ],
+    "insurer": {
+      "display": "<string>"
+    },
+    "item": [
+      {
+        "category": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ]
+        },
+        "encounter": [
+          {
+            "reference": "<string>"
+          }
+        ],
+        "locationCodeableConcept": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ]
+        },
+        "productOrService": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ],
+          "text": "<string>"
+        },
+        "sequence": "<number>",
+        "servicedPeriod": {
+          "end": "<string>",
+          "start": "<string>"
+        }
+      }
+    ],
+    "meta": {
+      "lastUpdated": "<string>",
+      "source": "<string>",
+      "tag": [
+        {
+          "code": "<string>",
+          "system": "<string>"
+        }
+      ],
+      "versionId": "<string>"
+    },
+    "outcome": "<string>",
+    "patient": {
+      "reference": "<string>"
+    },
+    "payment": {
+      "amount": {
+        "currency": "<string>",
+        "value": "<number>"
+      }
+    },
+    "provider": {
+      "reference": "<string>"
+    },
+    "referral": {
+      "reference": "<string>"
+    },
+    "resourceType": "<string>",
+    "status": "<string>",
+    "total": [
+      {
+        "amount": {
+          "currency": "<string>",
+          "value": "<number>"
+        },
+        "category": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ],
+          "text": "<string>"
+        }
+      }
+    ],
+    "type": {
+      "coding": [
+        {
+          "code": "<string>",
+          "system": "<string>"
+        }
+      ]
+    },
+    "use": "<string>"
+  },
+  "logical_patient": {
+    "created": "<string>",
+    "id": "<string>",
+    "identifier": [
+      {
+        "system": "<string>",
+        "value": "<string>"
+      }
+    ],
+    "insurance": [
+      {
+        "coverage": {
+          "identifier": {
+            "system": "<string>",
+            "value": "<string>"
+          }
+        },
+        "focal": "<boolean>"
+      }
+    ],
+    "insurer": {
+      "display": "<string>"
+    },
+    "item": [
+      {
+        "adjudication": [
+          {
+            "amount": {
+              "currency": "<string>",
+              "value": "<number>"
+            },
+            "category": {
+              "coding": [
+                {
+                  "code": "<string>"
+                }
+              ]
+            }
+          }
+        ],
+        "productOrService": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ]
+        },
+        "quantity": {
+          "value": "<number>"
+        },
+        "sequence": "<number>",
+        "servicedDate": "<string>"
+      }
+    ],
+    "meta": {
+      "lastUpdated": "<string>",
+      "source": "<string>",
+      "tag": [
+        {
+          "code": "<string>",
+          "system": "<string>"
+        }
+      ],
+      "versionId": "<string>"
+    },
+    "outcome": "<string>",
+    "patient": {
+      "identifier": {
+        "system": "<string>",
+        "value": "<string>"
+      }
+    },
+    "provider": {
+      "identifier": {
+        "system": "<string>",
+        "value": "<string>"
+      }
+    },
+    "resourceType": "<string>",
+    "status": "<string>",
+    "supportingInfo": [
+      {
+        "category": {
+          "coding": [
+            {
+              "code": "<string>"
+            }
+          ]
+        },
+        "sequence": "<number>",
+        "valueQuantity": {
+          "value": "<number>"
+        }
+      }
+    ],
+    "type": {
+      "coding": [
+        {
+          "code": "<string>",
+          "system": "<string>"
+        }
+      ]
+    },
+    "use": "<string>"
+  },
+  "no_line": {
+    "created": "<string>",
+    "id": "<string>",
+    "insurance": [
+      {
+        "coverage": {
+          "reference": "<string>"
+        },
+        "focal": "<boolean>"
+      }
+    ],
+    "insurer": {
+      "reference": "<string>"
+    },
+    "meta": {
+      "lastUpdated": "<string>",
+      "source": "<string>",
+      "versionId": "<string>"
+    },
+    "patient": {
+      "reference": "<string>"
+    },
+    "provider": {
+      "reference": "<string>"
+    },
+    "resourceType": "<string>",
+    "status": "<string>",
+    "total": [
+      {
+        "amount": {
+          "currency": "<string>",
+          "value": "<number>"
+        },
+        "category": {
+          "coding": [
+            {
+              "code": "<string>",
+              "display": "<string>",
+              "system": "<string>"
+            }
+          ]
+        }
+      }
+    ],
+    "type": {
+      "coding": [
+        {
+          "code": "<string>",
+          "display": "<string>",
+          "system": "<string>"
+        }
+      ]
+    },
+    "use": "<string>"
+  }
+}

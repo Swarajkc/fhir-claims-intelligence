@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claims Intelligence · Payer analytics</title>
+<link rel="stylesheet" href="ui.css">
+</head><body>
+<header><div class="wrap top">
+<div class="brand"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#066963"/><path d="M14 7h8v7h7v8h-7v7h-8v-7H7v-8h7z" fill="#fff"/><path d="M14 14h8v8h-8z" fill="#62d9bc"/></svg>Claims Intelligence</div>
+<nav id="nav" aria-label="Dashboard views"></nav>
+<button class="btn" id="help">Definitions</button>
+</div></header>
+<main class="wrap">
+<div class="heading"><div><h1 id="title">Claims overview</h1><div id="context" class="sub" aria-live="polite">Loading verified summaries…</div></div>
+<div class="tools">
+<label>Source<select id="source"><option value="hapi">HAPI R4 test data</option><option value="demo" selected>Synthetic demo</option></select></label>
+<label id="yearbox">Year<select id="year"><option value="">All years</option></select></label>
+<button id="download" class="btn primary" disabled>Export CSV</button>
+</div></div>
+<div id="panels"></div>
+<footer><span id="stamp"></span><span>Educational use · Test data only</span></footer>
+</main>
+<dialog id="definitions"><div class="dialogtop"><h2>How to read this dashboard</h2><button id="close" class="btn">Close</button></div>
+<p><b>Activity</b> counts accepted, current ExplanationOfBenefit (EOB) reports for claims. Several EOBs may refer to one submission. Active status and complete processing have different meanings.</p>
+<p><b>Reported payment</b> comes from the EOB payment element. Billing month locates the period of care. A payment date is separate and often missing. A value above submitted charges is a review signal.</p>
+<p><b>Submitted</b> is the coded charge. <b>Eligible</b> is an amount considered for adjudication. <b>Benefit</b> is the reported payable benefit. These measures overlap and should never be added together. A total insurer-paid figure requires additional evidence.</p>
+<p><b>Paid by patient</b> and <b>member liability</b> require their own explicit codes. Unavailable amounts are excluded from averages. Recorded zeros count.</p>
+<p><b>Services</b> count top-level active lines by service month. Provider volume uses the responsible provider reference and billing month. A local alias does not verify the provider’s identity.</p>
+<p><b>Utilization</b> groups linked patients with at least one active report or finished encounter. Quality and utilization cover the entire snapshot. All years includes missing dates. Selecting one year excludes them.</p>
+<p><b>Operations</b> uses closed billing months. Payment comparisons use adjacent months of the same currency. The workload model estimates active EOB volume, including partially processed reports. It excludes undated reports and the cutoff month. It uses no patient or provider features.</p>
+<p><b>Sources</b> are independent. HAPI is public test data. Synthetic demo is a deterministic teaching example. Neither describes an actual payer population.</p>
+</dialog>
+<script src="ui.js"></script>
+</body></html>
